@@ -1,0 +1,8 @@
+*.exe
+.vercel
+.next
+node_modules
+about.jpg
+ac.jpg
+performans.jpg
+*.tsbuildinfo
