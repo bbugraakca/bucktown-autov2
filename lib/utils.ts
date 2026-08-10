@@ -12,7 +12,7 @@ export function isOpenNow(): boolean {
   for (const schedule of HOURS) {
     if (!schedule.dayIndices.includes(day)) continue;
 
-    const [openStr, closeStr] = schedule.hours.split(" – ");
+    const [openStr, closeStr] = schedule.hours.split(" to ");
     const open = parseTimeToMinutes(openStr);
     const close = parseTimeToMinutes(closeStr);
 
@@ -34,8 +34,4 @@ function parseTimeToMinutes(time: string): number {
   if (period === "AM" && hours === 12) hours = 0;
 
   return hours * 60 + mins;
-}
-
-export function formatPhoneDisplay(phone: string): string {
-  return phone;
 }

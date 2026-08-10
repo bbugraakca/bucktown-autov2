@@ -3,6 +3,7 @@ export const BUSINESS = {
   logoText: "Bucktown Auto",
   tagline: "We Care About Your Car",
   phone: "+1 (773) 698-7457",
+  phoneDisplay: "(773) 698-7457",
   phoneHref: "tel:+17736987457",
   email: "mail@bucktownautorepair.com",
   emailHref: "mailto:mail@bucktownautorepair.com",
@@ -18,12 +19,13 @@ export const BUSINESS = {
   googleReviewsUrl:
     "https://www.google.com/maps/place/Bucktown+Auto+Repair+%26+Body+Shop",
   mapsEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.8!2d-87.669!3d41.910!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s1701+W+North+Ave%2C+Chicago%2C+IL+60622!5e0!3m2!1sen!2sus!4v1",
+    "https://maps.google.com/maps?q=1701+W+North+Ave,+Chicago,+IL+60622&z=15&output=embed",
   directionsUrl:
     "https://www.google.com/maps/dir/?api=1&destination=1701+W+North+Ave,+Chicago,+IL+60622",
   geo: { lat: 41.9102, lng: -87.6694 },
   priceRange: "$$",
   instagram: "https://www.instagram.com/bucktownauto1701/",
+  siteUrl: "https://bucktownautorepair.com",
 } as const;
 
 export const HOURS: {
@@ -31,9 +33,9 @@ export const HOURS: {
   hours: string;
   dayIndices: number[];
 }[] = [
-  { days: "Monday – Friday", hours: "8:00 AM – 7:00 PM", dayIndices: [1, 2, 3, 4, 5] },
-  { days: "Saturday", hours: "8:00 AM – 5:00 PM", dayIndices: [6] },
-  { days: "Sunday", hours: "10:00 AM – 4:00 PM", dayIndices: [0] },
+  { days: "Mon-Fri", hours: "8:00 AM to 7:00 PM", dayIndices: [1, 2, 3, 4, 5] },
+  { days: "Saturday", hours: "8:00 AM to 5:00 PM", dayIndices: [6] },
+  { days: "Sunday", hours: "10:00 AM to 4:00 PM", dayIndices: [0] },
 ];
 
 export const NAV_LINKS = [
@@ -48,49 +50,49 @@ export const NAV_LINKS = [
 export const SERVICES = [
   {
     id: "maintenance",
-    title: "Auto Maintenance Services",
+    title: "Auto Maintenance",
     description:
-      "Trust our experienced team for comprehensive Auto Maintenance Services, keeping your vehicle in top shape and maximizing its longevity.",
+      "Oil changes, filters, fluids, and inspections to keep your car running reliably.",
     icon: "Wrench",
     imageId: "maintenance",
   },
   {
     id: "brakes",
-    title: "Brake Repair — Pads & Rotors",
+    title: "Brake Repair (Pads & Rotors)",
     description:
-      "Ensure reliable stopping power and peace of mind with our meticulous brake repair service, featuring high-quality pads and rotors for optimal braking performance.",
+      "Brake pads, rotors, and fluid service with quality parts and a clear estimate up front.",
     icon: "Disc",
     imageId: "brakes",
   },
   {
     id: "shocks",
-    title: "Shocks & Struts Replacement",
+    title: "Shocks & Struts",
     description:
-      "Enhance your vehicle's stability and ride quality with our professional shocks and struts replacement, for a smoother, safer drive.",
+      "Shock and strut replacement to improve ride comfort and handling.",
     icon: "Activity",
     imageId: "shocks",
   },
   {
     id: "diagnosis",
-    title: "System Diagnosis & Repair",
+    title: "Diagnostics & Repair",
     description:
-      "Our skilled technicians provide accurate, efficient system diagnosis and repair, ensuring your vehicle's optimal functionality and reliability.",
+      "Check engine light, electrical issues, and computer diagnostics with plain-language explanations.",
     icon: "Cpu",
     imageId: "diagnosis",
   },
   {
     id: "ac",
-    title: "Air Conditioning Services",
+    title: "Air Conditioning",
     description:
-      "Stay cool and comfortable on the road with our top-notch A/C services — reliable repairs and maintenance for your vehicle's cooling system.",
+      "A/C recharge, leak checks, compressor work, and cooling system repairs.",
     icon: "Snowflake",
     imageId: "ac",
   },
   {
     id: "tires",
-    title: "Tires & Wheel Balancing",
+    title: "Tires & Balancing",
     description:
-      "Experience a smoother ride and improved safety with expert tire and wheel balancing, ensuring precise alignment and optimal performance.",
+      "Tire rotation, balancing, repair, and alignment for a smoother, safer drive.",
     icon: "CircleDot",
     imageId: "tires",
   },
@@ -98,7 +100,7 @@ export const SERVICES = [
     id: "tuning",
     title: "Performance Tuning",
     description:
-      "Unlock your vehicle's true potential with our professional performance tuning — custom ECU and engine tuning for more power, sharper response, and optimized drivability.",
+      "ECU and engine tuning for better power and throttle response.",
     icon: "Gauge",
     imageId: "tuning",
   },
@@ -106,7 +108,7 @@ export const SERVICES = [
     id: "body",
     title: "Body Repair & Painting",
     description:
-      "Restore your vehicle's aesthetics and structural integrity with our top-quality body repair and painting — impeccable craftsmanship and a flawless, color-matched finish.",
+      "Collision repair and color-matched paint work, from minor dents to full body jobs.",
     icon: "Paintbrush",
     imageId: "body",
   },
@@ -125,39 +127,28 @@ export const EXTENDED_SERVICES = [
   "Check Engine Light Diagnosis",
   "Suspension Repair",
   "Fuel System Service",
-  "ECU Performance Tuning",
 ] as const;
 
 export const WHY_CHOOSE_US = [
   {
-    title: "Expert Engineers",
-    description: "Unparalleled automotive expertise.",
+    title: "20+ Years in Bucktown",
+    description: "Same location on W North Ave, serving Chicago drivers since the early 2000s.",
     icon: "Award",
   },
   {
-    title: "Experienced Skills",
-    description: "Decades of hands-on mastery for superior service.",
-    icon: "Users",
+    title: "Walk-Ins Welcome",
+    description: "No appointment needed. Stop by during business hours or call ahead if you prefer.",
+    icon: "MapPin",
   },
   {
-    title: "Low Cost",
-    description: "Honest, low-cost solutions without compromising quality.",
+    title: "Fair Pricing",
+    description: "We explain the problem and give you a written estimate before any work starts.",
     icon: "DollarSign",
   },
   {
-    title: "Guaranteed Service",
-    description: "Reliable service guaranteed for your peace of mind.",
-    icon: "ShieldCheck",
-  },
-  {
-    title: "Trusted Work",
-    description: "Dependable, trusted workmanship you can rely on.",
-    icon: "Handshake",
-  },
-  {
-    title: "High Quality",
-    description: "Uncompromising quality for exceptional results.",
-    icon: "Gem",
+    title: "Mechanical & Body Shop",
+    description: "Repairs and collision work in one place, so you are not bouncing between shops.",
+    icon: "Car",
   },
 ] as const;
 
@@ -165,25 +156,25 @@ export const PROCESS_STEPS = [
   {
     step: 1,
     title: "Stop by or call",
-    description: "Walk-ins welcome — no appointment needed.",
+    description: "Walk-ins welcome. No appointment needed.",
     icon: "MapPin",
   },
   {
     step: 2,
-    title: "Free diagnosis & honest estimate",
-    description: "Transparent pricing before any work begins.",
+    title: "Get an estimate",
+    description: "We inspect the issue and tell you the cost before we start.",
     icon: "ClipboardCheck",
   },
   {
     step: 3,
-    title: "We fix it right the first time",
-    description: "Expert repairs backed by decades of experience.",
+    title: "We do the work",
+    description: "Our techs handle the repair and keep you updated if anything changes.",
     icon: "Wrench",
   },
   {
     step: 4,
-    title: "Drive away with confidence",
-    description: "Quality work you can trust on every visit.",
+    title: "Pick up your car",
+    description: "We walk you through what was done before you leave.",
     icon: "Car",
   },
 ] as const;
@@ -193,51 +184,37 @@ export const TESTIMONIALS = [
     name: "Marcus",
     neighborhood: "Bucktown",
     rating: 5,
-    text: "Walked in without an appointment and they got my brakes done same day. Fair price, honest guys — exactly what you want in a neighborhood shop.",
+    text: "Walked in without an appointment and they got my brakes done same day. Fair price, honest guys.",
     service: "Brake Repair",
   },
   {
     name: "Sarah",
     neighborhood: "Wicker Park",
     rating: 5,
-    text: "Had a fender bender and they matched the paint perfectly. Looks like the accident never happened. Insurance claim was handled smoothly too.",
+    text: "They matched the paint after a fender bender and helped with the insurance paperwork.",
     service: "Body & Paint",
   },
   {
     name: "James",
     neighborhood: "Logan Square",
     rating: 4,
-    text: "Been coming here for years. They always explain what's wrong and never push unnecessary repairs. Best mechanic in the area.",
+    text: "They explain what's wrong and don't push extra work. I've been coming here for years.",
     service: "General Repair",
   },
   {
     name: "Elena",
     neighborhood: "Ukrainian Village",
     rating: 5,
-    text: "My A/C died in July — they diagnosed and fixed it within a few hours. Cool air and cool service. Highly recommend.",
+    text: "My A/C died in July. They had it fixed the same afternoon.",
     service: "A/C Repair",
-  },
-  {
-    name: "David",
-    neighborhood: "River West",
-    rating: 4,
-    text: "Quick oil change and tire rotation on a Saturday morning. No wait, no hassle. Walk-ins really are welcome here.",
-    service: "Maintenance",
-  },
-  {
-    name: "Angela",
-    neighborhood: "Humboldt Park",
-    rating: 5,
-    text: "Had them tune my ECU and the difference is night and day — more power, smoother throttle, and they explained every step. Real pros.",
-    service: "Performance Tuning",
   },
 ] as const;
 
 export const STATS = [
   { value: 20, suffix: "+", label: "Years Experience" },
-  { value: 148, suffix: "+", label: "Reviews" },
+  { value: 148, suffix: "+", label: "Google Reviews" },
   { value: 4.0, suffix: "★", label: "Rating", decimals: 1 },
-  { value: 9, suffix: "+", label: "Core Services" },
+  { value: 8, suffix: "", label: "Core Services" },
   { value: 100, suffix: "%", label: "Walk-Ins Welcome" },
 ] as const;
 

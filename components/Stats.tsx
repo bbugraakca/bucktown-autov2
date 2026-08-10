@@ -20,7 +20,7 @@ function AnimatedCounter({
   useEffect(() => {
     if (!inView) return;
 
-    const duration = 2000;
+    const duration = 1500;
     const start = performance.now();
 
     const animate = (now: number) => {
@@ -46,28 +46,25 @@ function AnimatedCounter({
 
 export default function Stats() {
   return (
-    <section className="relative bg-panel border-y border-border py-10 overflow-hidden">
-      <div className="absolute inset-0 bg-carbon opacity-30" />
-      <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <section className="bg-panel border-y border-border py-10">
+      <div className="container-custom mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 md:gap-8"
+          transition={{ duration: 0.4 }}
+          className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-x-4 gap-y-8"
         >
           {STATS.map((stat) => (
             <div key={stat.label} className="text-center">
-              <p className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+              <p className="text-2xl md:text-3xl font-semibold text-white">
                 <AnimatedCounter
                   value={stat.value}
                   suffix={stat.suffix}
                   decimals={"decimals" in stat ? stat.decimals : 0}
                 />
               </p>
-              <p className="text-steel text-xs sm:text-sm uppercase tracking-wider mt-1">
-                {stat.label}
-              </p>
+              <p className="text-steel text-xs sm:text-sm mt-1">{stat.label}</p>
             </div>
           ))}
         </motion.div>

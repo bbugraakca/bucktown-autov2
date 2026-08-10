@@ -10,20 +10,17 @@ export default function CallbackForm() {
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    // TODO: connect form — e.g. Formspree, Resend, or custom API route
+    // TODO: connect form (Formspree, Resend, or custom API route)
     setSubmitted(true);
   };
 
   return (
     <section id="callback" className="section-padding bg-panel">
       <div className="container-custom max-w-2xl">
-        <ScrollReveal className="text-center mb-10">
-          <span className="eyebrow">Get In Touch</span>
-          <h2 className="section-heading mb-4">Request a Callback</h2>
-          <div className="red-divider mx-auto" />
-          <p className="text-gray-400 mt-6">
-            Fill out the form below and we&apos;ll get back to you promptly. Walk-ins are
-            always welcome — no appointment needed.
+        <ScrollReveal className="text-center mb-6">
+          <h2 className="section-heading">Request a Callback</h2>
+          <p className="text-gray-400 text-sm">
+            Fill out the form and we&apos;ll get back to you. Walk-ins welcome anytime.
           </p>
         </ScrollReveal>
 
@@ -32,7 +29,7 @@ export default function CallbackForm() {
             {submitted ? (
               <div className="text-center py-8">
                 <p className="text-white text-lg font-medium mb-2">Thank you!</p>
-                <p className="text-steel">
+                <p className="text-steel text-sm">
                   Your request has been received. We&apos;ll contact you shortly.
                 </p>
               </div>
@@ -48,7 +45,7 @@ export default function CallbackForm() {
                       id="name"
                       name="name"
                       required
-                      className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent transition-colors"
+                      className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent/50 transition-colors"
                       placeholder="Your name"
                     />
                   </div>
@@ -61,7 +58,7 @@ export default function CallbackForm() {
                       id="email"
                       name="email"
                       required
-                      className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent transition-colors"
+                      className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent/50 transition-colors"
                       placeholder="you@email.com"
                     />
                   </div>
@@ -70,14 +67,14 @@ export default function CallbackForm() {
                 <div className="grid sm:grid-cols-2 gap-5">
                   <div>
                     <label htmlFor="phone" className="block text-sm text-gray-300 mb-1.5">
-                      Contact Number <span className="text-accent">*</span>
+                      Phone <span className="text-accent">*</span>
                     </label>
                     <input
                       type="tel"
                       id="phone"
                       name="phone"
                       required
-                      className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent transition-colors"
+                      className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent/50 transition-colors"
                       placeholder="(773) 555-0123"
                     />
                   </div>
@@ -89,7 +86,7 @@ export default function CallbackForm() {
                       type="text"
                       id="vehicle"
                       name="vehicle"
-                      className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent transition-colors"
+                      className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent/50 transition-colors"
                       placeholder="2020 Honda Civic"
                     />
                   </div>
@@ -102,7 +99,7 @@ export default function CallbackForm() {
                   <select
                     id="service"
                     name="service"
-                    className="w-full bg-base border border-border rounded px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors"
+                    className="w-full bg-base border border-border rounded px-4 py-3 text-white focus:outline-none focus:border-accent/50 transition-colors"
                     defaultValue=""
                   >
                     <option value="" disabled>
@@ -124,7 +121,7 @@ export default function CallbackForm() {
                     id="message"
                     name="message"
                     rows={4}
-                    className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent transition-colors resize-none"
+                    className="w-full bg-base border border-border rounded px-4 py-3 text-white placeholder:text-gray-600 focus:outline-none focus:border-accent/50 transition-colors resize-none"
                     placeholder="Tell us about your vehicle and what you need..."
                   />
                 </div>

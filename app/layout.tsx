@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Oswald } from "next/font/google";
+import { Inter } from "next/font/google";
 import TopBar from "@/components/TopBar";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -9,12 +9,6 @@ import "./globals.css";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
-  display: "swap",
-});
-
-const oswald = Oswald({
-  subsets: ["latin"],
-  variable: "--font-oswald",
   display: "swap",
 });
 
@@ -41,10 +35,17 @@ export const metadata: Metadata = {
     siteName: "Bucktown Auto Repair & Body Shop",
     title: "Bucktown Auto Repair & Body Shop | We Care About Your Car",
     description:
-      "Premium auto repair & body shop in Bucktown, Chicago. Walk-ins welcome. 4.0★ · 148 Google Reviews.",
+      "Auto repair and body shop in Bucktown, Chicago. Walk-ins welcome. 4.0 rating, 148 Google reviews.",
     images: [{ url: "/images/hero-sportscar.jpg", width: 1920, height: 1080, alt: "Bucktown Auto" }],
   },
   robots: { index: true, follow: true },
+};
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  themeColor: "#0B0B0D",
 };
 
 export default function RootLayout({
@@ -53,11 +54,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${oswald.variable}`}>
+    <html lang="en" className={inter.variable}>
       <head>
         <JsonLd />
       </head>
-      <body>
+      <body className="font-sans">
         <TopBar />
         <Header />
         <main>{children}</main>

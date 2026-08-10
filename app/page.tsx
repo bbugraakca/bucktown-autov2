@@ -18,7 +18,7 @@ export default function HomePage() {
       <BodyShop compact />
       <WhyUs />
       <Process />
-      <Reviews limit={6} />
+      <Reviews limit={4} />
       <CallbackForm />
       <MapSection />
       <CtaBanner />

@@ -13,13 +13,13 @@ export function HoursTable() {
       <table className="w-full text-sm">
         <thead>
           <tr className="bg-card">
-            <th className="text-left px-4 py-3 text-white font-medium uppercase tracking-wider text-xs">
+            <th className="text-left px-4 py-3 text-steel font-medium text-xs">
               Day
             </th>
-            <th className="text-left px-4 py-3 text-white font-medium uppercase tracking-wider text-xs">
+            <th className="text-left px-4 py-3 text-steel font-medium text-xs">
               Hours
             </th>
-            <th className="text-left px-4 py-3 text-white font-medium uppercase tracking-wider text-xs hidden sm:table-cell">
+            <th className="text-left px-4 py-3 text-steel font-medium text-xs hidden sm:table-cell">
               Status
             </th>
           </tr>
@@ -42,9 +42,7 @@ export function HoursTable() {
                       <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                       Open Now
                     </span>
-                  ) : (
-                    <span className="text-steel text-xs">—</span>
-                  )}
+                  ) : null}
                 </td>
               </tr>
             );
@@ -59,12 +57,10 @@ export function MapSection() {
   return (
     <section className="section-padding bg-base">
       <div className="container-custom">
-        <ScrollReveal className="text-center mb-12">
-          <span className="eyebrow">Find Us</span>
-          <h2 className="section-heading mb-4">Service Area & Location</h2>
-          <div className="red-divider mx-auto" />
-          <p className="text-gray-400 mt-6 max-w-2xl mx-auto">
-            Serving {BUSINESS.serviceArea}. Conveniently located on W North Ave in Bucktown.
+        <ScrollReveal className="text-center mb-8">
+          <h2 className="section-heading">Find Us</h2>
+          <p className="text-gray-400 text-sm max-w-2xl mx-auto">
+            Serving {BUSINESS.serviceArea}.
           </p>
         </ScrollReveal>
 
@@ -73,7 +69,7 @@ export function MapSection() {
             <div className="rounded-lg overflow-hidden border border-border aspect-[4/3] lg:aspect-auto lg:h-full min-h-[300px]">
               <iframe
                 title="Bucktown Auto Repair location map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.245037!2d-87.6716!3d41.9102!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd2e37f9b8d03%3A0x6b8c8c8c8c8c8c8c!2s1701%20W%20North%20Ave%2C%20Chicago%2C%20IL%2060622!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                src={BUSINESS.mapsEmbedUrl}
                 width="100%"
                 height="100%"
                 style={{ border: 0, minHeight: 300 }}

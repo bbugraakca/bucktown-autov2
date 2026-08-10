@@ -1,4 +1,4 @@
-/** Central image registry — every section uses a unique automotive photo. */
+/** Central image registry. Every section uses a unique automotive photo. */
 
 export type ImageEntry = {
   src: string;
@@ -8,11 +8,11 @@ export type ImageEntry = {
 export const SITE_IMAGES = {
   hero: {
     src: "/images/hero-sportscar.jpg",
-    alt: "Sleek dark sports car — Bucktown Auto Repair Chicago hero",
+    alt: "Dark sports car, Bucktown Auto Repair Chicago",
   },
   aboutHero: {
     src: "/images/about-garage.jpg",
-    alt: "Vehicle raised on a hydraulic lift inside an auto repair garage",
+    alt: "Exterior of Bucktown Auto Repair shop at 1701 W North Ave, Chicago",
   },
   aboutTechnician: {
     src: "/images/about-technician.jpg",
@@ -36,7 +36,7 @@ export const SITE_IMAGES = {
   },
   ctaBanner: {
     src: "/images/cta-banner.jpg",
-    alt: "Performance car in an automotive workshop — call for a repair quote",
+    alt: "Performance car in an automotive workshop",
   },
   services: {
     maintenance: {
@@ -57,7 +57,7 @@ export const SITE_IMAGES = {
     },
     ac: {
       src: "/images/service-ac.jpg",
-      alt: "Technician using AC manifold gauge set to service automotive air conditioning system",
+      alt: "Technician using AC manifold gauge set to service automotive air conditioning",
     },
     tires: {
       src: "/images/service-tires.jpg",
@@ -65,7 +65,7 @@ export const SITE_IMAGES = {
     },
     tuning: {
       src: "/images/service-tuning.jpg",
-      alt: "Custom turbocharged engine bay with performance tuning upgrades — Garrett turbo and aftermarket intake",
+      alt: "Custom turbocharged engine bay with performance tuning upgrades",
     },
     body: {
       src: "/images/service-painting.jpg",

@@ -23,10 +23,9 @@ export default function BodyShop({
   image = SITE_IMAGES.bodyshopPaintbooth,
 }: BodyShopProps) {
   return (
-    <section className="section-padding bg-panel relative overflow-hidden">
-      <div className="absolute inset-0 bg-grain opacity-30 pointer-events-none" />
-      <div className="container-custom relative">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+    <section className="section-padding bg-panel">
+      <div className="container-custom">
+        <div className="grid lg:grid-cols-2 gap-10 items-center">
           <ScrollReveal>
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden border border-border">
               <Image
@@ -36,33 +35,28 @@ export default function BodyShop({
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-base/60 to-transparent" />
             </div>
           </ScrollReveal>
 
-          <ScrollReveal delay={0.15}>
-            <span className="eyebrow">Body Shop</span>
-            <h2 className="section-heading mb-4">
-              {compact ? "Collision & Paint Experts" : "Premium Body Repair & Painting"}
+          <ScrollReveal delay={0.1}>
+            <h2 className="section-heading">
+              {compact ? "Collision & Paint Experts" : "Body Repair & Painting"}
             </h2>
-            <div className="red-divider" />
-            <p className="text-gray-400 text-lg mb-6 leading-relaxed">
-              From minor dents to major collision damage, our body shop delivers
-              impeccable craftsmanship and flawless, color-matched finishes. We restore
-              your vehicle to pre-accident condition and assist with insurance claims
-              every step of the way.
+            <p className="text-gray-400 mb-5">
+              From minor dents to major collision damage. Color-matched finishes
+              and insurance claim help every step of the way.
             </p>
 
-            <ul className="space-y-3 mb-8">
+            <ul className="space-y-2.5 mb-8">
               {highlights.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-gray-300">
-                  <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" aria-hidden="true" />
+                <li key={item} className="flex items-start gap-2.5 text-gray-300 text-sm">
+                  <CheckCircle2 className="w-4 h-4 text-accent shrink-0 mt-0.5" aria-hidden="true" />
                   {item}
                 </li>
               ))}
             </ul>
 
-            <Link href="/contact" className="btn-primary">
+            <Link href="/contact" className="btn-primary w-full sm:w-auto">
               Get a Free Body Shop Estimate
             </Link>
           </ScrollReveal>
